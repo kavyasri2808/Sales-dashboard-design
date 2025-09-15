@@ -1,0 +1,12 @@
+Task 8: Simple Sales Dashboard Insights
+=======================================
+
+1. Monthly Sales Growth → Sales show a rising trend, with peaks in later months.
+2. Regional Performance → The West region leads in overall sales.
+3. Category Split → Technology dominates the revenue share, followed by Furniture and Office Supplies.
+4. Profitability → Despite smaller sales share, Office Supplies contributes steady profit margins.
+
+Deliverables:
+- Dashboard screenshot (PNG)
+- Dashboard PDF export
+- Insights (this file)
